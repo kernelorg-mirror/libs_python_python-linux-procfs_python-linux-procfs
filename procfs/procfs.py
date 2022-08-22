@@ -973,7 +973,7 @@ class smaps:
 
     def reload(self):
         line = None
-        with("/proc/%d/smaps" % self.pid) as f:
+        with open("/proc/%d/smaps" % self.pid) as f:
             while True:
                 line = self.parse_entry(f, line)
                 if not line:
@@ -1121,5 +1121,5 @@ if __name__ == '__main__':
         time.sleep(1)
         cs.reload()
         for cpu in cs:
-            print("%s: %d" % (cpu.name, cpu.usage))
+            print(f"{cpu}: {cs[cpu]}")
         print("-" * 10)
