@@ -26,7 +26,7 @@ from functools import reduce
 from six.moves import range
 from procfs.utilist import bitmasklist
 
-VERSION = "0.7.0"
+VERSION = "0.7.1"
 
 
 def is_s390():

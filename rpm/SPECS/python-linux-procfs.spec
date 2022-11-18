@@ -5,7 +5,7 @@
 %endif
 
 Name: python-linux-procfs
-Version: 0.7.0
+Version: 0.7.1
 Release: 1%{?dist}
 License: GPLv2
 Summary: Linux /proc abstraction classes
@@ -84,6 +84,12 @@ rm -rf %{buildroot}
 %endif
 
 %changelog
+* Fri Nov 18 2022 John Kacur <jkacur@redhat.com> - 0.7.1-1
+- python-linux-procfs: Correct VERSION number in procfs.py
+- python-linux-procfs: Use f-strings
+- python-linux-procfs: Add missing open in with statement
+- python-linux-procfs: Use sys.exit and add some docstrings
+
 * Mon Jan 10 2022 John Kacur <jkacur@redhat.com> - 0.7.0-1
 - python-linux-procfs: Add tar.xz and asc files to gitignore
 - python-linux-procfs: Fix traceback with non-utf8 chars in the
