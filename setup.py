@@ -17,7 +17,7 @@ if not SCHEME in sysconfig.get_scheme_names():
 PYTHONLIB = relpath(sysconfig.get_path('platlib', SCHEME), '/usr')
 
 setup(name="python-linux-procfs",
-    version = "0.7.1",
+    version = "0.7.3",
     description = "Linux /proc abstraction classes",
     author = "Arnaldo Carvalho de Melo",
     author_email = "acme@redhat.com",
