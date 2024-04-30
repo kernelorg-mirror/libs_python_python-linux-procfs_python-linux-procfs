@@ -6,9 +6,6 @@
 # Copyright (C) 2007 Red Hat, Inc.
 #
 
-from six.moves import range
-
-
 def hexbitmask(l, nr_entries):
     hexbitmask = []
     bit = 0
