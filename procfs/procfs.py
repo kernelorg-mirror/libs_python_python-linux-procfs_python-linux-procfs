@@ -3,7 +3,9 @@
 # -*- coding: utf-8 -*-
 # SPDX-License-Identifier: GPL-2.0-only
 #
-# Copyright (C) 2007-2015 Red Hat, Inc.
+# Copyright (C) 2007-2025 Red Hat, Inc.
+# Arnaldo Carvalho de Melo <acme@redhat.com>
+# John Kacur <jkacur@redhat.com>
 #
 
 import os

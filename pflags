@@ -1,24 +1,17 @@
 #! /usr/bin/python3
 # -*- python -*-
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: GPL-2.0-only
+#
 #   print process flags
-#   Copyright (C) 2015 Red Hat Inc.
+#   Copyright (C) 2015-2025 Red Hat, Inc.
 #   Arnaldo Carvalho de Melo <acme@redhat.com>
-#
-#   This application is free software; you can redistribute it and/or
-#   modify it under the terms of the GNU General Public License
-#   as published by the Free Software Foundation; version 2.
-#
-#   This application is distributed in the hope that it will be useful,
-#   but WITHOUT ANY WARRANTY; without even the implied warranty of
-#   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
-#   General Public License for more details.
+#   John Kacur <jkacur@redhat.com>
 
 
 import procfs, re, fnmatch, sys
 import argparse
 from functools import reduce
-from six.moves import map
 
 ps = None
 
