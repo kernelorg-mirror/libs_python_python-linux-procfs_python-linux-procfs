@@ -346,7 +346,7 @@ class process:
                 try:
                     setattr(self, attr, sclass(self.pid, self.basedir))
                 except FileNotFoundError:
-                    # The pid has disappeared, progate the error
+                    # The pid has disappeared, propagate the error
                     raise
             elif attr == "cmdline":
                 self.load_cmdline()
@@ -602,7 +602,7 @@ class interrupts:
 
     The information comes from the /proc/interrupts file, documented in
     'man procfs(5)', for instance, the 'cpu' dict is an array with one entry
-    per CPU present in the sistem, each value being the number of interrupts
+    per CPU present in the system, each value being the number of interrupts
     that took place per CPU.
 
     E.g.:
