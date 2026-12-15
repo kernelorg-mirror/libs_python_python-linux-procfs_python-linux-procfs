@@ -11,7 +11,7 @@ Copyright (c) 2008, 2009  Red Hat Inc.
 Abstractions to extract information from the Linux kernel /proc files.
 """
 __author__ = "Arnaldo Carvalho de Melo <acme@redhat.com>"
-__license__ = "GPLv2 License"
+__license__ = "GPL-2.0-only"
 
 from .procfs import *
 from .utilist import *
