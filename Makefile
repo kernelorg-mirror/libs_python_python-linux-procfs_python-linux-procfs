@@ -11,5 +11,9 @@ cleantags:
 pyclean:
 	@find . -type f \( -name \*~ -o -name \*.pyc \) -delete
 
+.PHONY: test
+test:
+	python3 bitmasklist_test.py
+
 clean: pyclean cleantags
 	rm -rf build dist *.egg-info
