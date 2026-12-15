@@ -32,6 +32,7 @@ Abstractions to extract information from the Linux kernel /proc files.
     packages=find_packages(include=["procfs*"]),
     scripts=["pflags"],
     install_requires=[],
+    python_requires=">=3.9",
     classifiers=[
         "Development Status :: 4 - Beta",
         "Intended Audience :: Developers",
