@@ -12,3 +12,4 @@ pyclean:
 	@find . -type f \( -name \*~ -o -name \*.pyc \) -delete
 
 clean: pyclean cleantags
+	rm -rf build dist *.egg-info
