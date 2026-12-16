@@ -20,12 +20,13 @@ python3 setup.py install
 ### Testing
 ```bash
 # Run the bitmasklist unit tests
-python3 bitmasklist_test.py
+make test
+# (equivalent to: python3 bitmasklist_test.py)
 ```
 
 ### Clean
 ```bash
-# Remove temporary files and tags
+# Remove temporary files, tags, and build output (build/, dist/, *.egg-info)
 make clean
 
 # Remove only Python cache files
@@ -85,13 +86,13 @@ The library consists of a single `procfs` package with two main modules:
 - Can filter by PID, process name, or glob patterns
 - Shows kernel process flags (PF_*) in human-readable format
 - Handles superseded flags (removes old flag names when new ones exist)
-- Note: Currently imports from `six.moves` which should be removed as Python 2 support is no longer needed (requires-python = ">=3.10")
 
 ## Python Version Requirements
 
-- Minimum Python version: 3.10
-- The codebase has been migrated away from Python 2/3 compatibility
-- Still has one remaining `six` import in `pflags` that should be removed
+- Minimum Python version: 3.9 (the RHEL 9 default); `requires-python` in
+  pyproject.toml and `python_requires` in setup.py are both ">=3.9"
+- Do not use 3.10+ features (e.g. `match`, `X | Y` type unions)
+- The codebase is Python 3 only; there are no remaining `six` imports
 
 ## Package Configuration
 
@@ -100,3 +101,5 @@ The project uses modern Python packaging with both:
 - `setup.py` - Legacy setup script for backwards compatibility
 
 Both files must be kept in sync for version numbers and metadata.
+
+There is no MANIFEST file; setuptools defaults decide the sdist contents.
