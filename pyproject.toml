@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "python-linux-procfs"
-version = "0.7.4"
+version = "0.7.5"
 description = "Linux /proc abstraction classes"
 readme = "README.md"
 license = {text = "GPL-2.0-only"}

@@ -15,7 +15,7 @@ import time
 from functools import reduce
 from procfs.utilist import bitmasklist
 
-VERSION = "0.7.4"
+VERSION = "0.7.5"
 
 def is_s390():
     """ Return True if running on s390 or s390x """
